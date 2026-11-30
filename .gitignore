@@ -205,6 +205,10 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Local planner database and browser verification artifacts
+/data/
+/artifacts/
+
 # Ruff stuff:
 .ruff_cache/
 
@@ -218,3 +222,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local agent handoff notes 
+/Handoffs/
