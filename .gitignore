@@ -208,7 +208,6 @@ tempCodeRunnerFile.py
 # Local planner database and browser verification artifacts
 /data/
 /artifacts/
-/output/pdf/
 
 # Ruff stuff:
 .ruff_cache/
